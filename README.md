@@ -99,9 +99,3 @@ pip install -r requirements.txt
 | Adversarial training | each batch = clean images + their FGSM or PGD versions; ε = 0.005 or 0.01 |
 | Watermark strengths | λ = 0.005, 0.01, 0.02, 0.05 |
 | Test set | paired: every test image is scored both clean and watermarked (20,000 images) |
-
-## AI usage
-
-The proposal was edited with help from ChatGPT, and parts of the exploratory notebooks were written
-with ChatGPT. The final code and notebook were written with help from Claude (Anthropic) and
-reviewed by the team.
