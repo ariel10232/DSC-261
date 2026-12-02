@@ -6,7 +6,7 @@ We hide an invisible watermark in CIFAR-10 images, train a ResNet50 to detect it
 fool the detector with adversarial attacks (FGSM, PGD). We also test whether adversarial training
 helps, and how watermark strength trades off against image quality.
 
-📄 **[Read the report](report/main.pdf)** · 📓 **[Open the notebook](final.ipynb)**
+📓 **[Open the notebook](final.ipynb)**
 
 ---
 
