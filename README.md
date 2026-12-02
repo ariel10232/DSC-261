@@ -43,7 +43,6 @@ Three things we did not expect:
 
 | If you want to… | Open |
 |---|---|
-| Read the full write-up | [`report/main.pdf`](report/main.pdf) |
 | See every table and figure with the code that makes it | [`final.ipynb`](final.ipynb) — runs in a few minutes, no GPU needed |
 | Look at the raw numbers | [`runs/full/all_results.csv`](runs/full/all_results.csv) |
 | Understand the method in code | [`wmrobust.py`](wmrobust.py) |
@@ -52,18 +51,11 @@ Three things we did not expect:
 
 ```
 ├── final.ipynb              ← main notebook: loads results, reproduces all tables and figures
-├── report/
-│   ├── main.pdf             ← final report
-│   ├── main.tex             LaTeX source
-│   ├── figures/             figures (generated)
-│   └── generated/           tables and numbers used in the text (generated)
 ├── wmrobust.py              core code: data, watermark, detector, attacks, training, evaluation
 ├── run_experiments.py       trains and evaluates all 8 detectors
 ├── controls.py              control experiments: random noise and the oracle attacker
-├── make_report_assets.py    builds report/figures and report/generated from the results
 ├── dsmlp_job.sh             job script we used on UCSD DSMLP
 ├── runs/full/               results of the full run (CSV files, training logs)
-├── proposal/                project proposal
 ├── main.ipynb               first exploratory notebook (baseline only)
 └── main revised Sam.ipynb   revised exploratory notebook
 ```
@@ -79,8 +71,7 @@ pip install -r requirements.txt
 | 1. Quick check | `python run_experiments.py --quick` | ~5 min on a GPU |
 | 2. Full study | `python run_experiments.py --exp all` | ~1 h on one GPU |
 | 3. Controls | `python controls.py --run runs/full` | ~3 min on a GPU |
-| 4. Figures and tables | `python make_report_assets.py --run runs/full --dest report` | seconds |
-| 5. Report PDF | `cd report && pdflatex main && bibtex main && pdflatex main && pdflatex main` | seconds |
+
 
 - CIFAR-10 downloads automatically into `data/`.
 - Step 2 is resumable: if it stops, run the same command again and it continues from the last epoch.
